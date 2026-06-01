@@ -1,0 +1,1022 @@
+[
+  {
+    "id": 1,
+    "word": "abandon",
+    "transcription": "/əˈbændən/",
+    "translation": "бросать, покидать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "оставить кого-то или что-то навсегда",
+      "прекратить делать что-либо до завершения"
+    ],
+    "examples": [
+      "She had to abandon her car in the snow.",
+      "The project was abandoned due to lack of funding."
+    ],
+    "synonyms": ["desert", "forsake", "leave"],
+    "level": "B1"
+  },
+  {
+    "id": 2,
+    "word": "ability",
+    "transcription": "/əˈbɪlɪti/",
+    "translation": "способность, умение",
+    "part_of_speech": "noun",
+    "meanings": [
+      "наличие навыков, знаний или умений для чего-либо",
+      "природный или приобретённый талант"
+    ],
+    "examples": [
+      "She has the ability to learn languages quickly.",
+      "His ability in mathematics is remarkable."
+    ],
+    "synonyms": ["skill", "capability", "talent"],
+    "level": "A2"
+  },
+  {
+    "id": 3,
+    "word": "achieve",
+    "transcription": "/əˈtʃiːv/",
+    "translation": "достигать, добиваться",
+    "part_of_speech": "verb",
+    "meanings": [
+      "успешно добиться чего-то после усилий",
+      "получить желаемый результат"
+    ],
+    "examples": [
+      "She worked hard to achieve her goals.",
+      "He achieved great success in his career."
+    ],
+    "synonyms": ["accomplish", "attain", "reach"],
+    "level": "B1"
+  },
+  {
+    "id": 4,
+    "word": "analyze",
+    "transcription": "/ˈænəlaɪz/",
+    "translation": "анализировать, исследовать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "тщательно изучать что-либо",
+      "разбирать на составные части для понимания"
+    ],
+    "examples": [
+      "Scientists analyze data to find patterns.",
+      "She analyzed the poem in detail."
+    ],
+    "synonyms": ["examine", "study", "investigate"],
+    "level": "B2"
+  },
+  {
+    "id": 5,
+    "word": "approach",
+    "transcription": "/əˈprəʊtʃ/",
+    "translation": "подход; приближаться",
+    "part_of_speech": "noun/verb",
+    "meanings": [
+      "способ решения проблемы или ситуации",
+      "двигаться ближе к кому-то или чему-то"
+    ],
+    "examples": [
+      "We need a new approach to this problem.",
+      "The storm is approaching the coast."
+    ],
+    "synonyms": ["method", "way", "strategy"],
+    "level": "B1"
+  },
+  {
+    "id": 6,
+    "word": "benefit",
+    "transcription": "/ˈbenɪfɪt/",
+    "translation": "польза, выгода; приносить пользу",
+    "part_of_speech": "noun/verb",
+    "meanings": [
+      "преимущество или положительный эффект",
+      "получать пользу от чего-либо"
+    ],
+    "examples": [
+      "Exercise has many health benefits.",
+      "Children benefit from reading regularly."
+    ],
+    "synonyms": ["advantage", "gain", "profit"],
+    "level": "B1"
+  },
+  {
+    "id": 7,
+    "word": "challenge",
+    "transcription": "/ˈtʃælɪndʒ/",
+    "translation": "вызов, трудность; оспаривать",
+    "part_of_speech": "noun/verb",
+    "meanings": [
+      "сложная задача, требующая усилий",
+      "подвергать сомнению или оспаривать"
+    ],
+    "examples": [
+      "Learning a new language is a challenge.",
+      "She challenged the court's decision."
+    ],
+    "synonyms": ["difficulty", "obstacle", "test"],
+    "level": "B1"
+  },
+  {
+    "id": 8,
+    "word": "communicate",
+    "transcription": "/kəˈmjuːnɪkeɪt/",
+    "translation": "общаться, передавать информацию",
+    "part_of_speech": "verb",
+    "meanings": [
+      "делиться информацией с другими",
+      "успешно передавать чувства или мысли"
+    ],
+    "examples": [
+      "It's important to communicate clearly.",
+      "They communicated by email every day."
+    ],
+    "synonyms": ["convey", "express", "share"],
+    "level": "B1"
+  },
+  {
+    "id": 9,
+    "word": "complex",
+    "transcription": "/ˈkɒmpleks/",
+    "translation": "сложный, комплексный",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "состоящий из многих взаимосвязанных частей",
+      "трудный для понимания или решения"
+    ],
+    "examples": [
+      "The human brain is extremely complex.",
+      "This is a complex situation with no easy solution."
+    ],
+    "synonyms": ["complicated", "intricate", "elaborate"],
+    "level": "B2"
+  },
+  {
+    "id": 10,
+    "word": "consequence",
+    "transcription": "/ˈkɒnsɪkwəns/",
+    "translation": "последствие, результат",
+    "part_of_speech": "noun",
+    "meanings": [
+      "результат или следствие какого-либо действия",
+      "важность или значимость"
+    ],
+    "examples": [
+      "Actions have consequences.",
+      "As a consequence of the drought, crops failed."
+    ],
+    "synonyms": ["result", "outcome", "effect"],
+    "level": "B2"
+  },
+  {
+    "id": 11,
+    "word": "contribute",
+    "transcription": "/kənˈtrɪbjuːt/",
+    "translation": "вносить вклад, способствовать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "давать что-то (деньги, время, идеи)",
+      "быть частью причины чего-либо"
+    ],
+    "examples": [
+      "Everyone contributed to the project.",
+      "Pollution contributes to climate change."
+    ],
+    "synonyms": ["donate", "provide", "give"],
+    "level": "B2"
+  },
+  {
+    "id": 12,
+    "word": "curious",
+    "transcription": "/ˈkjʊəriəs/",
+    "translation": "любопытный, интересующийся",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "желающий знать или узнать что-то",
+      "странный или необычный"
+    ],
+    "examples": [
+      "Children are naturally curious.",
+      "It's curious that he didn't call back."
+    ],
+    "synonyms": ["inquisitive", "interested", "nosy"],
+    "level": "B1"
+  },
+  {
+    "id": 13,
+    "word": "decision",
+    "transcription": "/dɪˈsɪʒən/",
+    "translation": "решение, постановление",
+    "part_of_speech": "noun",
+    "meanings": [
+      "выбор после обдумывания вариантов",
+      "официальное постановление"
+    ],
+    "examples": [
+      "It was a difficult decision to make.",
+      "The court's decision was final."
+    ],
+    "synonyms": ["choice", "resolution", "ruling"],
+    "level": "A2"
+  },
+  {
+    "id": 14,
+    "word": "demonstrate",
+    "transcription": "/ˈdemənstreɪt/",
+    "translation": "демонстрировать, показывать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "показывать, как что-то работает",
+      "ясно доказывать или показывать что-то"
+    ],
+    "examples": [
+      "She demonstrated how to use the software.",
+      "The results demonstrate the effectiveness of the treatment."
+    ],
+    "synonyms": ["show", "illustrate", "prove"],
+    "level": "B2"
+  },
+  {
+    "id": 15,
+    "word": "develop",
+    "transcription": "/dɪˈveləp/",
+    "translation": "развивать, разрабатывать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "расти или изменяться со временем",
+      "создавать что-то новое постепенно"
+    ],
+    "examples": [
+      "The city has developed rapidly.",
+      "They developed a new vaccine."
+    ],
+    "synonyms": ["grow", "evolve", "create"],
+    "level": "B1"
+  },
+  {
+    "id": 16,
+    "word": "efficient",
+    "transcription": "/ɪˈfɪʃənt/",
+    "translation": "эффективный, продуктивный",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "работающий хорошо без лишних затрат",
+      "дающий максимальный результат при минимальных усилиях"
+    ],
+    "examples": [
+      "This engine is very fuel-efficient.",
+      "She is an efficient worker."
+    ],
+    "synonyms": ["effective", "productive", "capable"],
+    "level": "B2"
+  },
+  {
+    "id": 17,
+    "word": "emphasize",
+    "transcription": "/ˈemfəsaɪz/",
+    "translation": "подчёркивать, акцентировать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "уделять особое внимание чему-либо",
+      "произносить с ударением"
+    ],
+    "examples": [
+      "She emphasized the importance of safety.",
+      "He emphasized every word."
+    ],
+    "synonyms": ["stress", "highlight", "underline"],
+    "level": "B2"
+  },
+  {
+    "id": 18,
+    "word": "environment",
+    "transcription": "/ɪnˈvaɪrənmənt/",
+    "translation": "окружающая среда, окружение",
+    "part_of_speech": "noun",
+    "meanings": [
+      "природный мир: воздух, вода, земля",
+      "условия, в которых живут люди или работают"
+    ],
+    "examples": [
+      "We must protect the environment.",
+      "A positive work environment increases productivity."
+    ],
+    "synonyms": ["surroundings", "habitat", "setting"],
+    "level": "B1"
+  },
+  {
+    "id": 19,
+    "word": "evaluate",
+    "transcription": "/ɪˈvæljueɪt/",
+    "translation": "оценивать, анализировать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "определять ценность или качество чего-либо",
+      "делать оценку на основе данных"
+    ],
+    "examples": [
+      "Teachers evaluate students regularly.",
+      "We need to evaluate the risks."
+    ],
+    "synonyms": ["assess", "judge", "appraise"],
+    "level": "B2"
+  },
+  {
+    "id": 20,
+    "word": "evidence",
+    "transcription": "/ˈevɪdəns/",
+    "translation": "доказательство, свидетельство",
+    "part_of_speech": "noun",
+    "meanings": [
+      "факты или знаки, подтверждающие что-либо",
+      "информация, используемая в суде"
+    ],
+    "examples": [
+      "There is no evidence of wrongdoing.",
+      "The fingerprints were key evidence."
+    ],
+    "synonyms": ["proof", "data", "indication"],
+    "level": "B2"
+  },
+  {
+    "id": 21,
+    "word": "experience",
+    "transcription": "/ɪkˈspɪəriəns/",
+    "translation": "опыт; переживать",
+    "part_of_speech": "noun/verb",
+    "meanings": [
+      "знания, полученные через практику",
+      "событие или ситуация, оставляющая впечатление"
+    ],
+    "examples": [
+      "She has five years of experience.",
+      "He experienced great joy when he graduated."
+    ],
+    "synonyms": ["knowledge", "practice", "encounter"],
+    "level": "A2"
+  },
+  {
+    "id": 22,
+    "word": "flexible",
+    "transcription": "/ˈfleksɪbəl/",
+    "translation": "гибкий, приспособляемый",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "легко изгибающийся, не ломкий",
+      "готовый меняться под обстоятельства"
+    ],
+    "examples": [
+      "Yoga makes you more flexible.",
+      "We need a flexible approach to the problem."
+    ],
+    "synonyms": ["adaptable", "pliable", "versatile"],
+    "level": "B1"
+  },
+  {
+    "id": 23,
+    "word": "generate",
+    "transcription": "/ˈdʒenəreɪt/",
+    "translation": "генерировать, производить",
+    "part_of_speech": "verb",
+    "meanings": [
+      "производить или создавать что-либо",
+      "вызывать или порождать идеи, интерес"
+    ],
+    "examples": [
+      "Solar panels generate electricity.",
+      "The news generated a lot of discussion."
+    ],
+    "synonyms": ["produce", "create", "yield"],
+    "level": "B2"
+  },
+  {
+    "id": 24,
+    "word": "global",
+    "transcription": "/ˈɡləʊbəl/",
+    "translation": "глобальный, мировой",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "охватывающий весь мир",
+      "относящийся ко всему в целом"
+    ],
+    "examples": [
+      "Climate change is a global issue.",
+      "We need a global solution."
+    ],
+    "synonyms": ["worldwide", "universal", "international"],
+    "level": "B1"
+  },
+  {
+    "id": 25,
+    "word": "hypothesis",
+    "transcription": "/haɪˈpɒθɪsɪs/",
+    "translation": "гипотеза, предположение",
+    "part_of_speech": "noun",
+    "meanings": [
+      "предположение, требующее проверки",
+      "идея как отправная точка для исследования"
+    ],
+    "examples": [
+      "The scientist tested her hypothesis.",
+      "His hypothesis was proven correct."
+    ],
+    "synonyms": ["theory", "assumption", "supposition"],
+    "level": "C1"
+  },
+  {
+    "id": 26,
+    "word": "identify",
+    "transcription": "/aɪˈdentɪfaɪ/",
+    "translation": "определять, идентифицировать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "распознать кого-то или что-то",
+      "установить или назвать что-либо"
+    ],
+    "examples": [
+      "Can you identify the problem?",
+      "Police identified the suspect."
+    ],
+    "synonyms": ["recognize", "determine", "pinpoint"],
+    "level": "B1"
+  },
+  {
+    "id": 27,
+    "word": "implement",
+    "transcription": "/ˈɪmplɪment/",
+    "translation": "осуществлять, реализовывать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "применять план или решение на практике",
+      "вводить что-либо в действие"
+    ],
+    "examples": [
+      "The new law was implemented last year.",
+      "They implemented new security measures."
+    ],
+    "synonyms": ["carry out", "execute", "apply"],
+    "level": "B2"
+  },
+  {
+    "id": 28,
+    "word": "innovative",
+    "transcription": "/ˈɪnəveɪtɪv/",
+    "translation": "инновационный, новаторский",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "вводящий новые идеи и методы",
+      "оригинальный и передовой"
+    ],
+    "examples": [
+      "The company uses innovative technology.",
+      "She is an innovative thinker."
+    ],
+    "synonyms": ["creative", "original", "pioneering"],
+    "level": "B2"
+  },
+  {
+    "id": 29,
+    "word": "investigate",
+    "transcription": "/ɪnˈvestɪɡeɪt/",
+    "translation": "расследовать, изучать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "проводить официальное расследование",
+      "тщательно изучать, исследовать"
+    ],
+    "examples": [
+      "Police are investigating the crime.",
+      "Scientists investigated the phenomenon."
+    ],
+    "synonyms": ["examine", "probe", "research"],
+    "level": "B2"
+  },
+  {
+    "id": 30,
+    "word": "justify",
+    "transcription": "/ˈdʒʌstɪfaɪ/",
+    "translation": "обосновывать, оправдывать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "приводить доводы в поддержку чего-либо",
+      "показывать, что что-то является правильным"
+    ],
+    "examples": [
+      "Can you justify your decision?",
+      "The results justified the effort."
+    ],
+    "synonyms": ["explain", "defend", "support"],
+    "level": "B2"
+  },
+  {
+    "id": 31,
+    "word": "knowledge",
+    "transcription": "/ˈnɒlɪdʒ/",
+    "translation": "знание, осведомлённость",
+    "part_of_speech": "noun",
+    "meanings": [
+      "информация и понимание, приобретённые через опыт",
+      "осознание или знакомство с фактами"
+    ],
+    "examples": [
+      "Knowledge is power.",
+      "She has extensive knowledge of history."
+    ],
+    "synonyms": ["understanding", "awareness", "expertise"],
+    "level": "A2"
+  },
+  {
+    "id": 32,
+    "word": "logical",
+    "transcription": "/ˈlɒdʒɪkəl/",
+    "translation": "логичный, обоснованный",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "основанный на чёткой разумной мысли",
+      "следующий правилам логики"
+    ],
+    "examples": [
+      "That's a logical conclusion.",
+      "His argument was clear and logical."
+    ],
+    "synonyms": ["rational", "reasonable", "coherent"],
+    "level": "B2"
+  },
+  {
+    "id": 33,
+    "word": "maintain",
+    "transcription": "/meɪnˈteɪn/",
+    "translation": "поддерживать, сохранять",
+    "part_of_speech": "verb",
+    "meanings": [
+      "сохранять что-то в нужном состоянии",
+      "утверждать что-то как истинное"
+    ],
+    "examples": [
+      "It's hard to maintain a healthy diet.",
+      "She maintained her innocence."
+    ],
+    "synonyms": ["preserve", "sustain", "keep"],
+    "level": "B2"
+  },
+  {
+    "id": 34,
+    "word": "method",
+    "transcription": "/ˈmeθəd/",
+    "translation": "метод, способ",
+    "part_of_speech": "noun",
+    "meanings": [
+      "определённый способ выполнения чего-либо",
+      "систематический порядок действий"
+    ],
+    "examples": [
+      "What method do you use for learning?",
+      "The scientific method involves testing."
+    ],
+    "synonyms": ["approach", "technique", "procedure"],
+    "level": "B1"
+  },
+  {
+    "id": 35,
+    "word": "motivate",
+    "transcription": "/ˈməʊtɪveɪt/",
+    "translation": "мотивировать, побуждать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "давать кому-то причину действовать",
+      "вдохновлять или стимулировать"
+    ],
+    "examples": [
+      "Good teachers motivate their students.",
+      "Money alone doesn't motivate people."
+    ],
+    "synonyms": ["inspire", "encourage", "drive"],
+    "level": "B1"
+  },
+  {
+    "id": 36,
+    "word": "negotiate",
+    "transcription": "/nɪˈɡəʊʃieɪt/",
+    "translation": "переговоры; договариваться",
+    "part_of_speech": "verb",
+    "meanings": [
+      "обсуждать условия для достижения соглашения",
+      "успешно преодолевать трудности"
+    ],
+    "examples": [
+      "They negotiated a peace deal.",
+      "He negotiated his way through the crowd."
+    ],
+    "synonyms": ["bargain", "discuss", "mediate"],
+    "level": "B2"
+  },
+  {
+    "id": 37,
+    "word": "obvious",
+    "transcription": "/ˈɒbviəs/",
+    "translation": "очевидный, явный",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "легко воспринимаемый или понимаемый",
+      "не требующий объяснений"
+    ],
+    "examples": [
+      "The answer is obvious.",
+      "It was obvious that she was tired."
+    ],
+    "synonyms": ["clear", "evident", "apparent"],
+    "level": "B1"
+  },
+  {
+    "id": 38,
+    "word": "participate",
+    "transcription": "/pɑːˈtɪsɪpeɪt/",
+    "translation": "участвовать, принимать участие",
+    "part_of_speech": "verb",
+    "meanings": [
+      "принимать активное участие в чём-либо",
+      "быть вовлечённым в деятельность"
+    ],
+    "examples": [
+      "Everyone was encouraged to participate.",
+      "She participated in the debate."
+    ],
+    "synonyms": ["take part", "engage", "join"],
+    "level": "B1"
+  },
+  {
+    "id": 39,
+    "word": "perspective",
+    "transcription": "/pəˈspektɪv/",
+    "translation": "перспектива, точка зрения",
+    "part_of_speech": "noun",
+    "meanings": [
+      "точка зрения на что-то",
+      "способность видеть вещи в их истинных отношениях"
+    ],
+    "examples": [
+      "Try to see it from my perspective.",
+      "Travel gives you a new perspective on life."
+    ],
+    "synonyms": ["viewpoint", "standpoint", "outlook"],
+    "level": "B2"
+  },
+  {
+    "id": 40,
+    "word": "potential",
+    "transcription": "/pəˈtenʃəl/",
+    "translation": "потенциал; возможный",
+    "part_of_speech": "noun/adjective",
+    "meanings": [
+      "возможность развития или достижения в будущем",
+      "возможный, но ещё не реализованный"
+    ],
+    "examples": [
+      "She has great potential as a singer.",
+      "There are potential risks involved."
+    ],
+    "synonyms": ["capability", "promise", "possibility"],
+    "level": "B2"
+  },
+  {
+    "id": 41,
+    "word": "precise",
+    "transcription": "/prɪˈsaɪs/",
+    "translation": "точный, чёткий",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "точный и правильный в деталях",
+      "без ошибок или отклонений"
+    ],
+    "examples": [
+      "Give me a precise answer.",
+      "The measurements must be precise."
+    ],
+    "synonyms": ["exact", "accurate", "specific"],
+    "level": "B2"
+  },
+  {
+    "id": 42,
+    "word": "priority",
+    "transcription": "/praɪˈɒrɪti/",
+    "translation": "приоритет, первостепенность",
+    "part_of_speech": "noun",
+    "meanings": [
+      "то, что считается более важным",
+      "право идти или действовать первым"
+    ],
+    "examples": [
+      "Safety is our top priority.",
+      "You need to set your priorities."
+    ],
+    "synonyms": ["precedence", "importance", "urgency"],
+    "level": "B2"
+  },
+  {
+    "id": 43,
+    "word": "process",
+    "transcription": "/ˈprəʊses/",
+    "translation": "процесс; обрабатывать",
+    "part_of_speech": "noun/verb",
+    "meanings": [
+      "серия действий для достижения результата",
+      "обрабатывать информацию или материалы"
+    ],
+    "examples": [
+      "Learning is a gradual process.",
+      "The factory processes raw materials."
+    ],
+    "synonyms": ["procedure", "operation", "system"],
+    "level": "B1"
+  },
+  {
+    "id": 44,
+    "word": "promote",
+    "transcription": "/prəˈməʊt/",
+    "translation": "продвигать, поощрять",
+    "part_of_speech": "verb",
+    "meanings": [
+      "поддерживать или активно способствовать чему-либо",
+      "повышать кого-то в должности"
+    ],
+    "examples": [
+      "The campaign promotes healthy eating.",
+      "She was promoted to manager."
+    ],
+    "synonyms": ["advance", "support", "boost"],
+    "level": "B1"
+  },
+  {
+    "id": 45,
+    "word": "relevant",
+    "transcription": "/ˈreləvənt/",
+    "translation": "актуальный, соответствующий",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "относящийся к теме или ситуации",
+      "важный для текущего вопроса"
+    ],
+    "examples": [
+      "Is this information relevant?",
+      "She has relevant experience for the job."
+    ],
+    "synonyms": ["applicable", "pertinent", "related"],
+    "level": "B2"
+  },
+  {
+    "id": 46,
+    "word": "research",
+    "transcription": "/rɪˈsɜːtʃ/",
+    "translation": "исследование; исследовать",
+    "part_of_speech": "noun/verb",
+    "meanings": [
+      "систематическое изучение чего-либо",
+      "проводить исследование с целью открытий"
+    ],
+    "examples": [
+      "She did research on climate change.",
+      "We need to research the topic further."
+    ],
+    "synonyms": ["study", "investigation", "inquiry"],
+    "level": "B1"
+  },
+  {
+    "id": 47,
+    "word": "significant",
+    "transcription": "/sɪɡˈnɪfɪkənt/",
+    "translation": "значительный, важный",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "достаточно большой или важный",
+      "имеющий особое значение"
+    ],
+    "examples": [
+      "There was a significant improvement.",
+      "This is a significant discovery."
+    ],
+    "synonyms": ["important", "major", "notable"],
+    "level": "B2"
+  },
+  {
+    "id": 48,
+    "word": "strategy",
+    "transcription": "/ˈstræteɪdʒi/",
+    "translation": "стратегия, план действий",
+    "part_of_speech": "noun",
+    "meanings": [
+      "план достижения долгосрочной цели",
+      "умелое планирование в бизнесе или игре"
+    ],
+    "examples": [
+      "We need a new marketing strategy.",
+      "Their strategy paid off in the end."
+    ],
+    "synonyms": ["plan", "approach", "tactic"],
+    "level": "B2"
+  },
+  {
+    "id": 49,
+    "word": "sufficient",
+    "transcription": "/səˈfɪʃənt/",
+    "translation": "достаточный, хватающий",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "столько, сколько нужно",
+      "удовлетворяющий требованиям"
+    ],
+    "examples": [
+      "Is there sufficient time to finish?",
+      "We have sufficient evidence."
+    ],
+    "synonyms": ["enough", "adequate", "ample"],
+    "level": "B2"
+  },
+  {
+    "id": 50,
+    "word": "technology",
+    "transcription": "/tekˈnɒlədʒi/",
+    "translation": "технология, техника",
+    "part_of_speech": "noun",
+    "meanings": [
+      "применение научных знаний в практических целях",
+      "машины и устройства, созданные наукой"
+    ],
+    "examples": [
+      "Technology changes rapidly.",
+      "Modern technology improves our lives."
+    ],
+    "synonyms": ["innovation", "machinery", "science"],
+    "level": "A2"
+  },
+  {
+    "id": 51,
+    "word": "transform",
+    "transcription": "/trænsˈfɔːm/",
+    "translation": "преобразовывать, трансформировать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "коренным образом менять форму или характер",
+      "менять что-то полностью"
+    ],
+    "examples": [
+      "Education can transform lives.",
+      "The city was transformed by the new development."
+    ],
+    "synonyms": ["change", "convert", "alter"],
+    "level": "B2"
+  },
+  {
+    "id": 52,
+    "word": "unique",
+    "transcription": "/juːˈniːk/",
+    "translation": "уникальный, единственный в своём роде",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "единственный в своём роде",
+      "особенно примечательный или необычный"
+    ],
+    "examples": [
+      "Everyone has a unique fingerprint.",
+      "This is a unique opportunity."
+    ],
+    "synonyms": ["one-of-a-kind", "distinctive", "special"],
+    "level": "B1"
+  },
+  {
+    "id": 53,
+    "word": "utilize",
+    "transcription": "/ˈjuːtɪlaɪz/",
+    "translation": "использовать, применять",
+    "part_of_speech": "verb",
+    "meanings": [
+      "использовать что-то практически и эффективно",
+      "применять ресурсы по назначению"
+    ],
+    "examples": [
+      "We should utilize all available resources.",
+      "How can we utilize this space better?"
+    ],
+    "synonyms": ["use", "employ", "apply"],
+    "level": "C1"
+  },
+  {
+    "id": 54,
+    "word": "valid",
+    "transcription": "/ˈvælɪd/",
+    "translation": "действительный, обоснованный",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "законный и допустимый",
+      "основанный на правде или разуме"
+    ],
+    "examples": [
+      "Is your passport still valid?",
+      "That's a valid argument."
+    ],
+    "synonyms": ["legitimate", "sound", "reasonable"],
+    "level": "B2"
+  },
+  {
+    "id": 55,
+    "word": "variable",
+    "transcription": "/ˈveəriəbəl/",
+    "translation": "переменная; непостоянный",
+    "part_of_speech": "noun/adjective",
+    "meanings": [
+      "элемент, способный изменяться",
+      "часто меняющийся, непоследовательный"
+    ],
+    "examples": [
+      "Temperature is a key variable.",
+      "The weather is variable in spring."
+    ],
+    "synonyms": ["factor", "element", "changing"],
+    "level": "B2"
+  },
+  {
+    "id": 56,
+    "word": "voluntary",
+    "transcription": "/ˈvɒləntəri/",
+    "translation": "добровольный, по своей воле",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "делаемый по собственному желанию",
+      "без принуждения"
+    ],
+    "examples": [
+      "Participation is voluntary.",
+      "She does voluntary work at the hospital."
+    ],
+    "synonyms": ["optional", "willing", "unpaid"],
+    "level": "B2"
+  },
+  {
+    "id": 57,
+    "word": "vulnerable",
+    "transcription": "/ˈvʌlnərəbəl/",
+    "translation": "уязвимый, незащищённый",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "подверженный физическому или эмоциональному вреду",
+      "слабый или незащищённый"
+    ],
+    "examples": [
+      "Children are vulnerable to disease.",
+      "The system is vulnerable to attack."
+    ],
+    "synonyms": ["exposed", "at risk", "unprotected"],
+    "level": "B2"
+  },
+  {
+    "id": 58,
+    "word": "widespread",
+    "transcription": "/ˈwaɪdspred/",
+    "translation": "широко распространённый",
+    "part_of_speech": "adjective",
+    "meanings": [
+      "встречающийся во многих местах",
+      "затрагивающий большое количество людей"
+    ],
+    "examples": [
+      "There is widespread concern about pollution.",
+      "The disease became widespread quickly."
+    ],
+    "synonyms": ["common", "extensive", "prevalent"],
+    "level": "B2"
+  },
+  {
+    "id": 59,
+    "word": "yield",
+    "transcription": "/jiːld/",
+    "translation": "уступать; производить, давать",
+    "part_of_speech": "verb",
+    "meanings": [
+      "производить или давать результат",
+      "уступать или сдаваться"
+    ],
+    "examples": [
+      "The field yields a good harvest.",
+      "He refused to yield to pressure."
+    ],
+    "synonyms": ["produce", "generate", "surrender"],
+    "level": "B2"
+  },
+  {
+    "id": 60,
+    "word": "zone",
+    "transcription": "/zəʊn/",
+    "translation": "зона, район",
+    "part_of_speech": "noun",
+    "meanings": [
+      "область, выделенная по определённому признаку",
+      "состояние максимальной концентрации (разг.)"
+    ],
+    "examples": [
+      "This is a no-parking zone.",
+      "The athlete was in the zone during the race."
+    ],
+    "synonyms": ["area", "region", "district"],
+    "level": "A2"
+  }
+]
